@@ -50,6 +50,8 @@ Found 3 results
 ```
 One of these addresses should be the live counter. We can figure out which one is the live counter using [the poke command](https://github.com/ElFeesho/tgbdual/wiki/Console/#poke-address-value) and manually changing the values.
 
+---
+
 ### clear_scan
 As the `scan` command is stateful, it can be useful to reset that state. The `clear_scan` command will do this.
 
@@ -58,6 +60,8 @@ As the `scan` command is stateful, it can be useful to reset that state. The `cl
 > clear_scan
 Cleared previous search results
 ```
+
+---
 
 ### scan_threshold [new-threshold]
 Sometimes, 3 results is too few to be able to get results for a `scan`. The threshold for printing results can be changed by using the `scan_threshold` command.
@@ -77,6 +81,8 @@ Found 8 results
 etc.
 ```
 
+---
+
 ### save
 Save the current state of the emulator to load later with `load`.
 
@@ -86,6 +92,8 @@ The save command takes no parameters:
 >save
 ```
 
+---
+
 ### load
 Load a previously saved state of the emulator, created with the `save` command.
 
@@ -94,6 +102,8 @@ The load command takes no parameters:
 ```
 >load
 ```
+
+---
 
 ### load_script [script file]
 Load a script file that may augment the current game.
@@ -112,6 +122,8 @@ Or
 >load_script script.lua
 ```
 
+---
+
 ### unload_script [script name]
 Unloads a previously loaded script, loaded using the `load_script` command.
 
@@ -120,6 +132,8 @@ Given a script was loaded named `script.wren`:
 ```
 >unload_script script.wren
 ```
+
+---
 
 ### quit
 Exit the emulator immediately
