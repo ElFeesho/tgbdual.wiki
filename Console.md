@@ -5,9 +5,13 @@ The console allows you to perform simple operations that may affect the currentl
 To overwrite a value in memory, the `poke` command can be used to write 8bit, 16bit and 32bit values (24bit values coming soon!)
 #### Example
 To write 128 to address `0x1234`:
-`poke 0x1234 128`
+```
+poke 0x1234 128
+```
 This also works with hexvalues:
-`poke 0x1234 0x80`
+```
+poke 0x1234 0x80
+```
 
 ---
 
