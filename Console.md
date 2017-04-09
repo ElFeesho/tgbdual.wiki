@@ -27,3 +27,19 @@ Given a player currently has 5 lives and we want to override that value, we will
 scan 5
 Found 1234 results
 ```
+1234 possible results makes it difficult to determine which value is the lives count, so, by altering the live count (by losing a life) we can scan one more time:
+```
+scan 4
+Found 32 results
+```
+The last scan will only check within the previous result set of 1234 addresses.
+Losing one more life should bring us really close to finding the address now:
+```
+scan 3
+Found 3 results
+0xf7a
+0x10b
+0x12ab
+```
+One of these addresses should be the live counter. We can figure out which one is the live counter using [the poke command](https://github.com/ElFeesho/tgbdual/wiki/Console/#poke-address-value) and manually changing the values.
+
