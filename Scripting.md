@@ -40,3 +40,15 @@ Input events can be queued by specifying a button, a depress time and a release 
 | DPad Left        | GameBoy.KEY_LEFT    | GameBoy.KEY_LEFT   |
 | DPad Right       | GameBoy.KEY_RIGHT   | GameBoy.KEY_RIGHT  |
 
+# Drawing API
+TGBDual exposes simple drawing APIs to allow HUDs to be rendered.
+
+## Drawing Functions
+
+| Function                   | Lua                                        | Wren                              |
+|----------------------------|--------------------------------------------|-----------------------------------|
+| Draw rectangle with outline and fill | `GameBoy.add_rect(x, y, width, height, stroke colour, fill colour)` | `GameBoy.addRect(x, y, width, height, stroke colour, fill colour)`  |
+| Draw an image              | `GameBoy.add_image(image file, x, y)` | `GameBoy.addImage(image file, x, y)` |
+| Draw text                  | `GameBoy.add_text(text, x, y)`        | `GameBoy.addText(text, x, y)`        |
+
+**NOTE: When drawing an image, if the file cannot be loaded, nothing will be rendered**
