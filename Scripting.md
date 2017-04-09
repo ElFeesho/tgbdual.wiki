@@ -25,7 +25,8 @@ Input events can be queued by specifying a button, a depress time and a release 
 | Function                   | Lua                                       | Wren                                    |
 |----------------------------|-------------------------------------------|-----------------------------------------|
 | Queue button press/release | `GameBoy.queue_key(key, start, duration)` | `GameBoy.queueKey(key, start, duration) |
-*NOTE: Durations are specified in milliseconds*
+
+**NOTE: Durations are specified in milliseconds**
 
 ## RAM Constants
 | Constant         | Lua                 | Wren               |
