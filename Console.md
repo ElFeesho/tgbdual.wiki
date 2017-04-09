@@ -72,3 +72,56 @@ Found 8 results
 0x....
 etc.
 ```
+
+### save
+Save the current state of the emulator to load later with `load`.
+
+#### Example
+The save command takes no parameters:
+```
+>save
+```
+
+### load
+Load a previously saved state of the emulator, created with the `save` command.
+
+#### Example
+The load command takes no parameters:
+```
+>load
+```
+
+### load_script [script file]
+Load a script file that may augment the current game.
+
+It is possible to load a Lua script or a Wren script. Loading the same script will reload it, effectively unloading and loading the script.
+
+See the [Script API Documentation](https://github.com/ElFeesho/tgbdual/wiki/Scripting) for examples of how to write a script.
+
+#### Example
+Given a script file called `script.wren` and `script.lua`
+```
+>load_script script.wren
+```
+Or
+```
+>load_script script.lua
+```
+
+### unload_script [script name]
+Unloads a previously loaded script, loaded using the `load_script` command.
+
+#### Example
+Given a script was loaded named `script.wren`:
+```
+>unload_script script.wren
+```
+
+### quit
+Exit the emulator immediately
+
+#### Example
+Fairly simple:
+```
+>quit
+```
