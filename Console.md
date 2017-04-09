@@ -15,7 +15,10 @@ This also works with hexvalues:
 To read a value in memory, the `peek` command can be used.
 #### Example
 To read a value at address `0x1234`:
-`peek 0x1234`
+```
+peek 0x1234
+0x1234: 16 (0x10)
+```
 
 ---
 
